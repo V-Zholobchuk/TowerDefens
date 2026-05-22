@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 72c113f1bfc54c2498cee2686dac23cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1772249675771038795
+    second: Golem_death (1)_0
+  - first:
+      213: -2757870002887788799
+    second: Golem_death (1)_1
+  - first:
+      213: 8536182733621892514
+    second: Golem_death (1)_2
+  - first:
+      213: 3711019141838693157
+    second: Golem_death (1)_3
+  - first:
+      213: 1600457762629416942
+    second: Golem_death (1)_4
+  - first:
+      213: 7595004675885965294
+    second: Golem_death (1)_5
+  - first:
+      213: 6040893737872370009
+    second: Golem_death (1)_6
+  - first:
+      213: -1229907722472372808
+    second: Golem_death (1)_7
+  - first:
+      213: 82717940324053625
+    second: Golem_death (1)_8
+  - first:
+      213: 219650688852326454
+    second: Golem_death (1)_9
+  - first:
+      213: 7968898605431814100
+    second: Golem_death (1)_10
+  - first:
+      213: 3856593102680307961
+    second: Golem_death (1)_11
+  - first:
+      213: 2532341362650700784
+    second: Golem_death (1)_12
+  - first:
+      213: -8727010640188464743
+    second: Golem_death (1)_13
+  - first:
+      213: 2211742593700805376
+    second: Golem_death (1)_14
+  - first:
+      213: 9061658779120122900
+    second: Golem_death (1)_15
+  - first:
+      213: -8774789335129244046
+    second: Golem_death (1)_16
+  - first:
+      213: 8682598136999441985
+    second: Golem_death (1)_17
+  - first:
+      213: 6128210636963198876
+    second: Golem_death (1)_18
+  - first:
+      213: -2181630984297229670
+    second: Golem_death (1)_19
+  - first:
+      213: -8519177443879427440
+    second: Golem_death (1)_20
+  - first:
+      213: -5985439015678765843
+    second: Golem_death (1)_21
+  - first:
+      213: 5901936984195592550
+    second: Golem_death (1)_22
+  - first:
+      213: 497216592804871978
+    second: Golem_death (1)_23
+  - first:
+      213: 7385911541784784777
+    second: Golem_death (1)_24
+  - first:
+      213: -181605772535474594
+    second: Golem_death (1)_25
+  - first:
+      213: 7110628296085811634
+    second: Golem_death (1)_26
+  - first:
+      213: -1883006176329517280
+    second: Golem_death (1)_27
+  - first:
+      213: 4516331664871442971
+    second: Golem_death (1)_28
+  - first:
+      213: 6231812394889183134
+    second: Golem_death (1)_29
+  - first:
+      213: -979470742941428924
+    second: Golem_death (1)_30
+  - first:
+      213: -3879228374172596367
+    second: Golem_death (1)_31
+  - first:
+      213: 2778417123670403024
+    second: Golem_death (1)_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem_death (1)_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 281
+        width: 82
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3bd564f44b767e0800000000000000
+      internalID: -1772249675771038795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 280
+        width: 83
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107fa2d18d31ab9d0800000000000000
+      internalID: -2757870002887788799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_2
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 280
+        width: 82
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a51b5738fc967670800000000000000
+      internalID: 8536182733621892514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_3
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 281
+        width: 83
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52368f76f30308330800000000000000
+      internalID: 3711019141838693157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 281
+        width: 83
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7fa830bd7f53610800000000000000
+      internalID: 1600457762629416942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 280
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef1d9d3380e66960800000000000000
+      internalID: 7595004675885965294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_6
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 282
+        width: 83
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959a3cb39d095d350800000000000000
+      internalID: 6040893737872370009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 283
+        width: 83
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b54687517d7eeee0800000000000000
+      internalID: -1229907722472372808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_8
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 283
+        width: 83
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9723199478fd52100800000000000000
+      internalID: 82717940324053625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 188
+        width: 83
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63876b3432b5c0300800000000000000
+      internalID: 219650688852326454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_10
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 188
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d77ed38f07379e60800000000000000
+      internalID: 7968898605431814100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_11
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 188
+        width: 83
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f83b786efe558530800000000000000
+      internalID: 3856593102680307961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 188
+        width: 83
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbd2da6d0fa42320800000000000000
+      internalID: 2532341362650700784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_13
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 188
+        width: 83
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99123887f0e63e680800000000000000
+      internalID: -8727010640188464743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_14
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 188
+        width: 83
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b3320bb20b1be10800000000000000
+      internalID: 2211742593700805376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_15
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 188
+        width: 83
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c314d16aa71cd70800000000000000
+      internalID: 9061658779120122900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_16
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 188
+        width: 83
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e3cbc279fa93680800000000000000
+      internalID: -8774789335129244046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_17
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 98
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146f153d009ce7870800000000000000
+      internalID: 8682598136999441985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_18
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 98
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9736fc0b17cb0550800000000000000
+      internalID: 6128210636963198876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_19
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 99
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a925af5bd2a49b1e0800000000000000
+      internalID: -2181630984297229670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_20
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 103
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092eb07504dc5c980800000000000000
+      internalID: -8519177443879427440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_21
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 105
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de414bd6de27feca0800000000000000
+      internalID: -5985439015678765843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 104
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661f7b5da64e7e150800000000000000
+      internalID: 5901936984195592550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 98
+        width: 72
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f70965bd776e600800000000000000
+      internalID: 497216592804871978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_24
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 99
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f2a8e3a67008660800000000000000
+      internalID: 7385911541784784777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 7
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56dcd6138eca7df0800000000000000
+      internalID: -181605772535474594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 7
+        width: 77
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b13906f2c60ea260800000000000000
+      internalID: 7110628296085811634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_27
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 7
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0273306fbd73ed5e0800000000000000
+      internalID: -1883006176329517280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_28
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 7
+        width: 77
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ac28c78bb3dae30800000000000000
+      internalID: 4516331664871442971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_29
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 7
+        width: 66
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ffe380b58db7650800000000000000
+      internalID: 6231812394889183134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_30
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 7
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443961b7c883862f0800000000000000
+      internalID: -979470742941428924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_31
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 7
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17783d2c8563a2ac0800000000000000
+      internalID: -3879228374172596367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_death (1)_32
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 7
+        width: 67
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7ac3e37abee8620800000000000000
+      internalID: 2778417123670403024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golem_death (1)_0: -1772249675771038795
+      Golem_death (1)_1: -2757870002887788799
+      Golem_death (1)_10: 7968898605431814100
+      Golem_death (1)_11: 3856593102680307961
+      Golem_death (1)_12: 2532341362650700784
+      Golem_death (1)_13: -8727010640188464743
+      Golem_death (1)_14: 2211742593700805376
+      Golem_death (1)_15: 9061658779120122900
+      Golem_death (1)_16: -8774789335129244046
+      Golem_death (1)_17: 8682598136999441985
+      Golem_death (1)_18: 6128210636963198876
+      Golem_death (1)_19: -2181630984297229670
+      Golem_death (1)_2: 8536182733621892514
+      Golem_death (1)_20: -8519177443879427440
+      Golem_death (1)_21: -5985439015678765843
+      Golem_death (1)_22: 5901936984195592550
+      Golem_death (1)_23: 497216592804871978
+      Golem_death (1)_24: 7385911541784784777
+      Golem_death (1)_25: -181605772535474594
+      Golem_death (1)_26: 7110628296085811634
+      Golem_death (1)_27: -1883006176329517280
+      Golem_death (1)_28: 4516331664871442971
+      Golem_death (1)_29: 6231812394889183134
+      Golem_death (1)_3: 3711019141838693157
+      Golem_death (1)_30: -979470742941428924
+      Golem_death (1)_31: -3879228374172596367
+      Golem_death (1)_32: 2778417123670403024
+      Golem_death (1)_4: 1600457762629416942
+      Golem_death (1)_5: 7595004675885965294
+      Golem_death (1)_6: 6040893737872370009
+      Golem_death (1)_7: -1229907722472372808
+      Golem_death (1)_8: 82717940324053625
+      Golem_death (1)_9: 219650688852326454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

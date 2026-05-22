@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: ec7337b6e8d5ae64ebdcaa87814d3b84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2756685560720069259
+    second: Golem_walk (1)_0
+  - first:
+      213: 290651335678954237
+    second: Golem_walk (1)_1
+  - first:
+      213: -3343455267602844668
+    second: Golem_walk (1)_2
+  - first:
+      213: -8400424701106319191
+    second: Golem_walk (1)_3
+  - first:
+      213: -5508956580533131541
+    second: Golem_walk (1)_4
+  - first:
+      213: 8650450709324974580
+    second: Golem_walk (1)_5
+  - first:
+      213: 3858654295862522188
+    second: Golem_walk (1)_6
+  - first:
+      213: 5321863204358055711
+    second: Golem_walk (1)_7
+  - first:
+      213: 5735871445460422020
+    second: Golem_walk (1)_8
+  - first:
+      213: 2615455344112315395
+    second: Golem_walk (1)_9
+  - first:
+      213: -7067238419458756945
+    second: Golem_walk (1)_10
+  - first:
+      213: -6003218684738387526
+    second: Golem_walk (1)_11
+  - first:
+      213: 7689878475212352569
+    second: Golem_walk (1)_12
+  - first:
+      213: 1539643289675402425
+    second: Golem_walk (1)_13
+  - first:
+      213: 1977816048674434603
+    second: Golem_walk (1)_14
+  - first:
+      213: 4524780656869982762
+    second: Golem_walk (1)_15
+  - first:
+      213: -1197743469363296216
+    second: Golem_walk (1)_16
+  - first:
+      213: -9090779622248002811
+    second: Golem_walk (1)_17
+  - first:
+      213: -2003440851486783611
+    second: Golem_walk (1)_18
+  - first:
+      213: -479701317336076686
+    second: Golem_walk (1)_19
+  - first:
+      213: -5381530724108741524
+    second: Golem_walk (1)_20
+  - first:
+      213: -3672060223823957598
+    second: Golem_walk (1)_21
+  - first:
+      213: 7936446106025956129
+    second: Golem_walk (1)_22
+  - first:
+      213: -6443659855997921141
+    second: Golem_walk (1)_23
+  - first:
+      213: -3903270041149063968
+    second: Golem_walk (1)_24
+  - first:
+      213: -4662360835613162275
+    second: Golem_walk (1)_25
+  - first:
+      213: -4091237811887917544
+    second: Golem_walk (1)_26
+  - first:
+      213: -1995478568084275956
+    second: Golem_walk (1)_27
+  - first:
+      213: 2140247161575322322
+    second: Golem_walk (1)_28
+  - first:
+      213: 5518368674270121869
+    second: Golem_walk (1)_29
+  - first:
+      213: 7145090905839524957
+    second: Golem_walk (1)_30
+  - first:
+      213: -3800688803710891574
+    second: Golem_walk (1)_31
+  - first:
+      213: 2344336495644270187
+    second: Golem_walk (1)_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem_walk (1)_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 280
+        width: 78
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57de4db86194eb9d0800000000000000
+      internalID: -2756685560720069259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 280
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa03a099d9980400800000000000000
+      internalID: 290651335678954237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 280
+        width: 75
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404bf140629a991d0800000000000000
+      internalID: -3343455267602844668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 283
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a01420ed32bb6b80800000000000000
+      internalID: -8400424701106319191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_4
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 280
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6a54e7d214c83b0800000000000000
+      internalID: -5508956580533131541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_5
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 280
+        width: 78
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9475c86139c0870800000000000000
+      internalID: 8650450709324974580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_6
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 283
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41bbe753a1bc8530800000000000000
+      internalID: 3858654295862522188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_7
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 283
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17ebfe436e0bd940800000000000000
+      internalID: 5321863204358055711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_8
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 280
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d89ff80b8e99f40800000000000000
+      internalID: 5735871445460422020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 182
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c26b737c6fb4420800000000000000
+      internalID: 2615455344112315395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 182
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faeea21f9102ced90800000000000000
+      internalID: -7067238419458756945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 182
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab14e23a96840bca0800000000000000
+      internalID: -6003218684738387526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_12
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 184
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c64f00bbfe7ba60800000000000000
+      internalID: 7689878475212352569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_13
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 182
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc8ae12a69ed5510800000000000000
+      internalID: 1539643289675402425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 181
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e6e44a73d927b10800000000000000
+      internalID: 1977816048674434603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_15
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 181
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224b4bb8004bce30800000000000000
+      internalID: 4524780656869982762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_16
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 182
+        width: 83
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8288e8819a2c06fe0800000000000000
+      internalID: -1197743469363296216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_17
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 103
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b4c8c391017d180800000000000000
+      internalID: -9090779622248002811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 92
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587cf9609295234e0800000000000000
+      internalID: -2003440851486783611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_19
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 90
+        width: 72
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e65e58132c759f0800000000000000
+      internalID: -479701317336076686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_20
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 92
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64d5a9a156f055b0800000000000000
+      internalID: -5381530724108741524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_21
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 103
+        width: 72
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1b12d8ea83a0dc0800000000000000
+      internalID: -3672060223823957598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 103
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12395b03fabe32e60800000000000000
+      internalID: 7936446106025956129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_23
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 93
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b889ccd30858396a0800000000000000
+      internalID: -6443659855997921141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_24
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 90
+        width: 75
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecb2e6f39cc4d9c0800000000000000
+      internalID: -3903270041149063968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_25
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 7
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd48592b587fb4fb0800000000000000
+      internalID: -4662360835613162275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 7
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81636cae2e00937c0800000000000000
+      internalID: -4091237811887917544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_27
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 7
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d7e6890d2ae44e0800000000000000
+      internalID: -1995478568084275956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_28
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 7
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d23c35347fa3bd10800000000000000
+      internalID: 2140247161575322322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_29
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 7
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f8389521f259c40800000000000000
+      internalID: 5518368674270121869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 7
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c50729256782360800000000000000
+      internalID: 7145090905839524957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_31
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 7
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac902018bad314bc0800000000000000
+      internalID: -3800688803710891574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_walk (1)_32
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 7
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e5cd83f91c88020800000000000000
+      internalID: 2344336495644270187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0f0a663852a384d4f92e895a452e197d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golem_walk (1)_0: -2756685560720069259
+      Golem_walk (1)_1: 290651335678954237
+      Golem_walk (1)_10: -7067238419458756945
+      Golem_walk (1)_11: -6003218684738387526
+      Golem_walk (1)_12: 7689878475212352569
+      Golem_walk (1)_13: 1539643289675402425
+      Golem_walk (1)_14: 1977816048674434603
+      Golem_walk (1)_15: 4524780656869982762
+      Golem_walk (1)_16: -1197743469363296216
+      Golem_walk (1)_17: -9090779622248002811
+      Golem_walk (1)_18: -2003440851486783611
+      Golem_walk (1)_19: -479701317336076686
+      Golem_walk (1)_2: -3343455267602844668
+      Golem_walk (1)_20: -5381530724108741524
+      Golem_walk (1)_21: -3672060223823957598
+      Golem_walk (1)_22: 7936446106025956129
+      Golem_walk (1)_23: -6443659855997921141
+      Golem_walk (1)_24: -3903270041149063968
+      Golem_walk (1)_25: -4662360835613162275
+      Golem_walk (1)_26: -4091237811887917544
+      Golem_walk (1)_27: -1995478568084275956
+      Golem_walk (1)_28: 2140247161575322322
+      Golem_walk (1)_29: 5518368674270121869
+      Golem_walk (1)_3: -8400424701106319191
+      Golem_walk (1)_30: 7145090905839524957
+      Golem_walk (1)_31: -3800688803710891574
+      Golem_walk (1)_32: 2344336495644270187
+      Golem_walk (1)_4: -5508956580533131541
+      Golem_walk (1)_5: 8650450709324974580
+      Golem_walk (1)_6: 3858654295862522188
+      Golem_walk (1)_7: 5321863204358055711
+      Golem_walk (1)_8: 5735871445460422020
+      Golem_walk (1)_9: 2615455344112315395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

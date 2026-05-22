@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 3f9796f4679772b4b901cbc3ab47dc72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2879029609401963113
+    second: Goblin_walk_0
+  - first:
+      213: -72500057605473
+    second: Goblin_walk_1
+  - first:
+      213: -4012273151357831769
+    second: Goblin_walk_2
+  - first:
+      213: -5447211695865198283
+    second: Goblin_walk_3
+  - first:
+      213: -8049344128233983545
+    second: Goblin_walk_4
+  - first:
+      213: -879601572924108900
+    second: Goblin_walk_5
+  - first:
+      213: -8031237309063354119
+    second: Goblin_walk_6
+  - first:
+      213: -3130544630467849315
+    second: Goblin_walk_7
+  - first:
+      213: 6877986912413936529
+    second: Goblin_walk_8
+  - first:
+      213: 2849828764773894708
+    second: Goblin_walk_9
+  - first:
+      213: 1537664612179650722
+    second: Goblin_walk_10
+  - first:
+      213: 5228611643778564693
+    second: Goblin_walk_11
+  - first:
+      213: -3277085325493995262
+    second: Goblin_walk_12
+  - first:
+      213: -6735622102845815126
+    second: Goblin_walk_13
+  - first:
+      213: -391078454405000329
+    second: Goblin_walk_14
+  - first:
+      213: -4958584210780652314
+    second: Goblin_walk_15
+  - first:
+      213: 1631449432860868276
+    second: Goblin_walk_16
+  - first:
+      213: 4522845065593784354
+    second: Goblin_walk_17
+  - first:
+      213: -6704496979910211076
+    second: Goblin_walk_18
+  - first:
+      213: -4805045706567085863
+    second: Goblin_walk_19
+  - first:
+      213: -8188414077359193205
+    second: Goblin_walk_20
+  - first:
+      213: -992347630935746963
+    second: Goblin_walk_21
+  - first:
+      213: 6835577552747805221
+    second: Goblin_walk_22
+  - first:
+      213: 8106499571168195548
+    second: Goblin_walk_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goblin_walk_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 359
+        width: 47
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79da3c1f2d1ab08d0800000000000000
+      internalID: -2879029609401963113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 363
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9af1d3cf0ebffff0800000000000000
+      internalID: -72500057605473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 361
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ba77a3da8158c0800000000000000
+      internalID: -4012273151357831769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_3
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 358
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5390a9bb2dd9764b0800000000000000
+      internalID: -5447211695865198283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_4
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 363
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1bcb1a92cfa4090800000000000000
+      internalID: -8049344128233983545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_5
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 361
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fcbfd97070bc3f0800000000000000
+      internalID: -879601572924108900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 248
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f82a6ef7305b8090800000000000000
+      internalID: -8031237309063354119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 248
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d931573be321e84d0800000000000000
+      internalID: -3130544630467849315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_8
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 248
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19be73cd7a4837f50800000000000000
+      internalID: 6877986912413936529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_9
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 248
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ac90b9920ac8720800000000000000
+      internalID: 2849828764773894708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 248
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a828a061d1e65510800000000000000
+      internalID: 1537664612179650722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_11
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 248
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55284ef6692cf8840800000000000000
+      internalID: 5228611643778564693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 130
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209f84b52447582d0800000000000000
+      internalID: -3277085325493995262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_13
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 130
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa60b9262634682a0800000000000000
+      internalID: -6735622102845815126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 130
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77391edb73c929af0800000000000000
+      internalID: -391078454405000329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_15
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 130
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecfe879ee19f2bb0800000000000000
+      internalID: -4958584210780652314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_16
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 130
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be3faa8d9214a610800000000000000
+      internalID: 1631449432860868276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_17
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 130
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22888d4cf9f54ce30800000000000000
+      internalID: 4522845065593784354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_18
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 11
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9c5cac487d4f2a0800000000000000
+      internalID: -6704496979910211076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 11
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d09d8a536c015db0800000000000000
+      internalID: -4805045706567085863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_20
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 11
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83823dd7c8ec5e80800000000000000
+      internalID: -8188414077359193205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_21
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 11
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66df5c56197a32f0800000000000000
+      internalID: -992347630935746963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 11
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52aba2a5199dcde50800000000000000
+      internalID: 6835577552747805221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goblin_walk_23
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 11
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3365fe862108070800000000000000
+      internalID: 8106499571168195548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Goblin_walk_0: -2879029609401963113
+      Goblin_walk_1: -72500057605473
+      Goblin_walk_10: 1537664612179650722
+      Goblin_walk_11: 5228611643778564693
+      Goblin_walk_12: -3277085325493995262
+      Goblin_walk_13: -6735622102845815126
+      Goblin_walk_14: -391078454405000329
+      Goblin_walk_15: -4958584210780652314
+      Goblin_walk_16: 1631449432860868276
+      Goblin_walk_17: 4522845065593784354
+      Goblin_walk_18: -6704496979910211076
+      Goblin_walk_19: -4805045706567085863
+      Goblin_walk_2: -4012273151357831769
+      Goblin_walk_20: -8188414077359193205
+      Goblin_walk_21: -992347630935746963
+      Goblin_walk_22: 6835577552747805221
+      Goblin_walk_23: 8106499571168195548
+      Goblin_walk_3: -5447211695865198283
+      Goblin_walk_4: -8049344128233983545
+      Goblin_walk_5: -879601572924108900
+      Goblin_walk_6: -8031237309063354119
+      Goblin_walk_7: -3130544630467849315
+      Goblin_walk_8: 6877986912413936529
+      Goblin_walk_9: 2849828764773894708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
