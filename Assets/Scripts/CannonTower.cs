@@ -1,21 +1,21 @@
-using UnityEngine;
+п»їusing UnityEngine;
 public class CannonTower : MonoBehaviour
 {
-    [Header("Налаштування Вежі")]
+    [Header("РќР°Р»Р°С€С‚СѓРІР°РЅРЅСЏ Р’РµР¶С–")]
     public TowerData towerData;
     public string enemyTag = "Enemy";
-    [Header("Стрільба")]
+    [Header("РЎС‚СЂС–Р»СЊР±Р°")]
     public GameObject bulletPrefab;
     public Transform firePoint;
     public float barrelLength = 1.0f;
-    [Header("Графіка та Поворот")]
+    [Header("Р“СЂР°С„С–РєР° С‚Р° РџРѕРІРѕСЂРѕС‚")]
     public SpriteRenderer cannonSpriteRenderer;
     public Sprite[] directionSprites;
     public float turnSpeed = 5f;
     private float currentAngle = 0f;
     private Transform target;
     private float fireCountdown = 0f;
-    [Header("Ефекти")]
+    [Header("Р•С„РµРєС‚Рё")]
     public GameObject muzzleFlashPrefab;
     void Update()
     {
@@ -100,6 +100,10 @@ public class CannonTower : MonoBehaviour
         if (bullet != null)
         {
             bullet.target = target;
+        }
+        if (towerData != null && towerData.shootSound != null)
+        {
+            AudioSource.PlayClipAtPoint(towerData.shootSound, transform.position);
         }
     }
     void OnDrawGizmosSelected()

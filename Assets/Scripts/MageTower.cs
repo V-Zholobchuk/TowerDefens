@@ -1,14 +1,14 @@
-using UnityEngine;
+п»їusing UnityEngine;
 public class MageTower : MonoBehaviour
 {
-    [Header("Налаштування Мага")]
+    [Header("РќР°Р»Р°С€С‚СѓРІР°РЅРЅСЏ РњР°РіР°")]
     public TowerData towerData;
     public string enemyTag = "Enemy";
-    [Header("Стрільба")]
+    [Header("РЎС‚СЂС–Р»СЊР±Р°")]
     public GameObject fireballPrefab;
     public Transform firePoint;
     public float staffLength = 0.5f;
-    [Header("Графіка та Поворот")]
+    [Header("Р“СЂР°С„С–РєР° С‚Р° РџРѕРІРѕСЂРѕС‚")]
     public SpriteRenderer mageSpriteRenderer;
     public Sprite[] directionSprites;
     public float turnSpeed = 10f;
@@ -86,6 +86,10 @@ public class MageTower : MonoBehaviour
         if (fireball != null) fireball.target = target;
         Iceball iceball = bulletGO.GetComponent<Iceball>();
         if (iceball != null) iceball.target = target;
+        if (towerData != null && towerData.shootSound != null)
+        {
+            AudioSource.PlayClipAtPoint(towerData.shootSound, transform.position);
+        }
     }
     void OnDrawGizmosSelected()
     {

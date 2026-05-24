@@ -64,6 +64,11 @@ public class Tower : MonoBehaviour
         {
             archerAnim.SetTrigger("Shoot");
         }
+        
+        if (towerData != null && towerData.shootSound != null)
+        {
+            AudioSource.PlayClipAtPoint(towerData.shootSound, transform.position);
+        }
     }
     void OnDrawGizmosSelected()
     {

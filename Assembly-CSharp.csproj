@@ -67,6 +67,7 @@
     <Compile Include="Assets\Scripts\TowerData.cs" />
     <Compile Include="Assets\Scripts\EnemyMovement.cs" />
     <Compile Include="Assets\Scripts\PoolManager.cs" />
+    <Compile Include="Assets\Scripts\AudioManager.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />
     <Compile Include="Assets\Scripts\BuildMenuManager.cs" />
     <Compile Include="Assets\Scripts\CannonTower.cs" />

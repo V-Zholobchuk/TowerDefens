@@ -7,4 +7,7 @@ public class TowerData : ScriptableObject
     public int damage;
     public float range;
     public float fireRate;
+    
+    [Header("Audio")]
+    public AudioClip shootSound;
 }

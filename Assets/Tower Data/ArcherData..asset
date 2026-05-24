@@ -17,3 +17,4 @@ MonoBehaviour:
   damage: 10
   range: 3
   fireRate: 1
+  shootSound: {fileID: 8300000, guid: 537574a737543344e8c78da1a27e2534, type: 3}
