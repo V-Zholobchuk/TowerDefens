@@ -241,4 +241,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   maxHp: 15
   hp: 15
-  goldReward: 20
+  goldReward: 5
