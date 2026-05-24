@@ -872,6 +872,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PoolManager
   archerBulletPrefab: {fileID: 2816384368974193834, guid: 1368ab6d44a8f5546b75981b5526feee, type: 3}
+  fireballPrefab: {fileID: 4137074527194042860, guid: 8ec437cfa587201498f4df9844a66522, type: 3}
+  iceballPrefab: {fileID: 5055522896001727562, guid: 0347080efd9f7154eb564d6aca51b07d, type: 3}
 --- !u!4 &147876447
 Transform:
   m_ObjectHideFlags: 0
@@ -23905,7 +23907,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -77.400024, y: 21.699951}
+  m_AnchoredPosition: {x: -77.3999, y: 21.699951}
   m_SizeDelta: {x: 159.94, y: 43.399994}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1037290822
@@ -26474,7 +26476,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: '300
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

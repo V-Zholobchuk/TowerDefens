@@ -222,8 +222,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Tower
   bulletPrefab: {fileID: 2816384368974193834, guid: 1368ab6d44a8f5546b75981b5526feee, type: 3}
-  range: 2.5
-  fireRate: 1
+  towerData: {fileID: 11400000, guid: bf8374cf548e9e94ea43c7a4c7c3e49c, type: 2}
   usePool: 0
   archerAnim: {fileID: 3966567350113726265}
   firePoint: {fileID: 7242521333239418860}

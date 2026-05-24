@@ -47,8 +47,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6529056e4db347c499408dec8dec60a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CannonTower
-  range: 7
-  fireRate: 0.5
+  towerData: {fileID: 11400000, guid: 51ff5ab8a86196c4cb208342bf54347a, type: 2}
   enemyTag: Enemy
   bulletPrefab: {fileID: 4299151091060491027, guid: cf7dad861b583c24798510805731a4fc, type: 3}
   firePoint: {fileID: 7315480801830354786}

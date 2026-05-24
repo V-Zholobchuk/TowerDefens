@@ -138,8 +138,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34c8d4dcb74006246b525e9cb8926c8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MageTower
-  range: 4.58
-  fireRate: 0.8
+  towerData: {fileID: 11400000, guid: 3097d338f758a2648b58bb6dfbe611ab, type: 2}
   enemyTag: Enemy
   fireballPrefab: {fileID: 4137074527194042860, guid: 8ec437cfa587201498f4df9844a66522, type: 3}
   firePoint: {fileID: 7695552365620247043}

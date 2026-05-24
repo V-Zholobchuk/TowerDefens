@@ -1,43 +1,73 @@
-using System.Collections.Generic; // Потрібно для роботи зі списками/чергами
+using System.Collections.Generic;
 using UnityEngine;
-
 public class PoolManager : MonoBehaviour
 {
-    // Це "Сінґлтон". Він дозволяє іншим скриптам легко звертатися до цього менеджера без складних пошуків
     public static PoolManager instance;
-
-    public GameObject archerBulletPrefab; // Шаблон нашого снаряда
-
-    // Це наш "кошик" (черга), де будуть зберігатися вимкнені снаряди
+    public GameObject archerBulletPrefab;
+    public GameObject fireballPrefab;
+    public GameObject iceballPrefab;
     private Queue<GameObject> archerBulletsPool = new Queue<GameObject>();
-
+    private Queue<GameObject> fireballsPool = new Queue<GameObject>();
+    private Queue<GameObject> iceballsPool = new Queue<GameObject>();
     void Awake()
     {
-        instance = this; // Налаштовуємо швидкий доступ при старті
+        instance = this;
     }
-
-    // Цю функцію ми будемо викликати ЗАМІСТЬ Instantiate
     public GameObject GetArcherBullet(Vector3 position)
     {
-        // Якщо в кошику є хоча б один снаряд
         if (archerBulletsPool.Count > 0)
         {
-            GameObject bullet = archerBulletsPool.Dequeue(); // Дістаємо його
-            bullet.SetActive(true); // Вмикаємо (робимо видимим)
-            bullet.transform.position = position; // Ставимо на місце пострілу
+            GameObject bullet = archerBulletsPool.Dequeue();
+            bullet.SetActive(true);
+            bullet.transform.position = position;
             return bullet;
         }
         else
         {
-            // Якщо кошик порожній (усі снаряди зараз летять), комп'ютеру доведеться створити новий
             return Instantiate(archerBulletPrefab, position, Quaternion.identity);
         }
     }
-
-    // Цю функцію ми будемо викликати ЗАМІСТЬ Destroy
     public void ReturnArcherBullet(GameObject bullet)
     {
-        bullet.SetActive(false); // Просто ховаємо снаряд
-        archerBulletsPool.Enqueue(bullet); // І кладемо назад у кошик
+        bullet.SetActive(false);
+        archerBulletsPool.Enqueue(bullet);
+    }
+    public GameObject GetFireball(Vector3 position)
+    {
+        if (fireballsPool.Count > 0)
+        {
+            GameObject fireball = fireballsPool.Dequeue();
+            fireball.SetActive(true);
+            fireball.transform.position = position;
+            return fireball;
+        }
+        else
+        {
+            return Instantiate(fireballPrefab, position, Quaternion.identity);
+        }
+    }
+    public void ReturnFireball(GameObject fireball)
+    {
+        fireball.SetActive(false);
+        fireballsPool.Enqueue(fireball);
+    }
+    public GameObject GetIceball(Vector3 position)
+    {
+        if (iceballsPool.Count > 0)
+        {
+            GameObject iceball = iceballsPool.Dequeue();
+            iceball.SetActive(true);
+            iceball.transform.position = position;
+            return iceball;
+        }
+        else
+        {
+            return Instantiate(iceballPrefab, position, Quaternion.identity);
+        }
+    }
+    public void ReturnIceball(GameObject iceball)
+    {
+        iceball.SetActive(false);
+        iceballsPool.Enqueue(iceball);
     }
 }

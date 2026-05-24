@@ -257,6 +257,7 @@ MonoBehaviour:
   damage: 20
   explosionEffectPrefab: {fileID: 5415657370413734800, guid: da4aaa21cd53fa54e9d49864a0164ddb, type: 3}
   target: {fileID: 0}
+  isPooled: 1
 --- !u!96 &3477948805961138046
 TrailRenderer:
   serializedVersion: 4
